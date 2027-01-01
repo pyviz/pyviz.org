@@ -176,6 +176,12 @@
       badges: pypi
       builtons: [kiva]
 
+    - repo: danlil240/Spectra
+      pypi_name: spectra-plot
+      site: https://danlil240.github.io/Spectra/
+      badges: pypi, site
+      builtons: [vulkan]
+
     - repo: sciapp/gr
       site: https://gr-framework.org/python.html
       badges: pypi, site
