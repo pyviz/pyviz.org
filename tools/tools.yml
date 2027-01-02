@@ -156,6 +156,13 @@
       site: http://www.pyqtgraph.org
       builtons: [qt, opengl]
 
+    - repo: epezent/implot
+      pypi_name: imgui-bundle
+      site: https://imgui-bundle.pages.dev
+      conda_channel: conda-forge
+      conda_package: imgui-bundle
+      badges: pypi, conda, site
+
     - repo: newville/wxmplot
       site: https://newville.github.io/wxmplot/
       conda_channel: conda-forge
